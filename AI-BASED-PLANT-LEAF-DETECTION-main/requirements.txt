@@ -1,0 +1,12 @@
+streamlit
+numpy
+pandas
+Pillow
+torch
+torchvision
+ultralytics
+requests
+google-generativeai
+opencv-python-headless
+gdown
+dill
